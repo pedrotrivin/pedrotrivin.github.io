@@ -17,7 +17,7 @@ nav_order: 6
   Media coverage: *[La Vanguardia](https://www.lavanguardia.com/economia/20250603/10746893/subida-smi-provoco-aumento-consumo-electronica-ocio.html)*
 
 - [Kyriacou, A.](https://www.udg.edu/ca/directori/pagina-personal?ID=2001744&language=es-ES) and P. Trivin (2026): [Populism and the Rule of Law: The Importance of Institutional Legacies](https://onlinelibrary.wiley.com/doi/full/10.1111/ajps.12935), ***American Journal of Political Science***, 70: 104–119.  [[Replication Package](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LUXWMV)].  
-  Media coverage: *[El Pais](https://elpais.com/opinion/2026-02-17/el-estado-de-derecho-bajo-presion-en-estados-unidos.html), [The Bulwark](https://www.thebulwark.com/p/so-youve-just-elected-populist-nationalists)*
+  Media coverage: *[El Pais](https://elpais.com/opinion/2026-02-17/el-estado-de-derecho-bajo-presion-en-estados-unidos.html)*
 
 
 

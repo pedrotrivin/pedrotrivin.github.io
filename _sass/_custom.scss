@@ -1,0 +1,33 @@
+/*******************************************************************************
+ * Custom styles (navy / serif restyle, Dec 2026)
+ ******************************************************************************/
+
+$serif-font: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+h1,
+h2,
+h3,
+.post-title,
+.navbar-brand.title {
+  font-family: $serif-font;
+}
+
+.post-header .post-title {
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.post-header .desc {
+  font-family: $serif-font;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--global-text-color-light);
+}
+
+article p {
+  line-height: 1.7;
+}
+
+.profile img {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15) !important;
+}

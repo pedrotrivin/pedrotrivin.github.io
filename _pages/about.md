@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: # <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: Senior Assistant Professor of Economics · University of Eastern Piedmont
 
 profile:
   align: right

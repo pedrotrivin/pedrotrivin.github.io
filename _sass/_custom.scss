@@ -31,27 +31,3 @@ article p {
 .profile img {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15) !important;
 }
-
-// Box under the profile photo: same width as the photo
-.profile .more-info {
-  width: 100%;
-
-  p {
-    display: block !important;
-    width: 100%;
-    text-align: justify;
-    text-align-last: justify;
-  }
-
-  // Photo credit: small, light, italic, right under the photo
-  p.photo-credit {
-    font-family: $serif-font;
-    font-size: 0.7rem !important;
-    font-style: italic !important;
-    color: var(--global-text-color-light) !important;
-    opacity: 0.8;
-    text-align: right;
-    text-align-last: right;
-    margin: 0.2rem 0 0.6rem 0 !important;
-  }
-}

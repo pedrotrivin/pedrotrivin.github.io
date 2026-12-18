@@ -9,7 +9,7 @@ profile:
   image: Foto_Trivin_workshop.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-     <p class="photo-credit">Photo: Hannes Woidich</p>
+     <p class="photo-credit" style="font-size: 0.7rem; font-style: italic; color: #9a9a9a;">Photo: Hannes Woidich</p>
      <p>University of Eastern Piedmont</p>
      <p>Department of Studies for Economics and Business</p>
      <p>Via Perrone 18, Novara. Office: 112.</p>

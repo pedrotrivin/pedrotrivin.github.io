@@ -91,8 +91,8 @@ nav_order: 6
 <h2 class="pub-section">Book chapters</h2>
 
 <div class="pub">
-  <div class="pub-title"><a href="https://www.e-elgar.com/shop/gbp/elgar-encyclopedia-of-consumption-9781800884748.html">Marginal Propensity to Consume</a></div>
-  <div class="pub-meta">In J.M. Labeaga and J.A. Molina (eds.), <em>Elgar Encyclopedia of Consumption</em>, Edward Elgar</div>
+  <div class="pub-title"><a href="https://doi.org/10.4337/9781800884755.00027">The Marginal Propensity to Consume</a></div>
+  <div class="pub-meta">In J.M. Labeaga and J.A. Molina (eds.), <em>Elgar Encyclopedia of Consumption</em>, Edward Elgar, 2026, pp. 217–228</div>
   <div class="pub-links">
     <a class="pub-btn" href="https://www.dropbox.com/scl/fi/0kgi2bfm77ta049279ntr/MPC_chapter.pdf?rlkey=2iirmybhl5ol44ikh0ac4erp0&st=rrubgnb5&dl=0">Ungated</a>
   </div>

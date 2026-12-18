@@ -31,3 +31,9 @@ article p {
 .profile img {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15) !important;
 }
+
+// Home page: justified welcome text
+.post article > .clearfix p {
+  text-align: justify;
+  hyphens: auto;
+}

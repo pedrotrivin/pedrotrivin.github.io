@@ -37,3 +37,9 @@ article p {
   text-align: justify;
   hyphens: auto;
 }
+
+// More space between the welcome text and the photo
+.profile.float-right {
+  margin-left: 2rem;
+  margin-bottom: 1rem;
+}

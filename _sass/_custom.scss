@@ -43,3 +43,59 @@ article p {
   margin-left: 2rem;
   margin-bottom: 1rem;
 }
+
+// Publications & working papers: three-line entries
+.pub-section {
+  font-family: $serif-font;
+  font-size: 1.35rem;
+  font-weight: 400;
+  margin: 2.25rem 0 1rem 0;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.pub {
+  margin-bottom: 1.4rem;
+}
+
+.pub-title {
+  font-family: $serif-font;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.pub-meta {
+  margin-top: 0.15rem;
+  font-size: 0.95rem;
+  color: var(--global-text-color-light);
+
+  a {
+    color: inherit;
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub-links {
+  margin-top: 0.4rem;
+
+  .pub-btn {
+    display: inline-block;
+    margin: 0 0.35rem 0.3rem 0;
+    padding: 0.05rem 0.6rem;
+    font-size: 0.75rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 999px;
+    color: var(--global-theme-color);
+
+    &:hover {
+      background-color: var(--global-theme-color);
+      color: var(--global-hover-text-color);
+      text-decoration: none;
+    }
+  }
+}

@@ -12,7 +12,7 @@ profile:
      <p class="photo-credit">Photo: Hannes Woidich</p>
      <p>University of Eastern Piedmont</p>
      <p>Department of Studies for Economics and Business</p>
-     <p>Via Perrone 18, Novara. Office: TBC.</p>
+     <p>Via Perrone 18, Novara. Office: 112.</p>
 
 news: false # includes a list of news items
 latest_posts: false # includes a list of the newest posts
